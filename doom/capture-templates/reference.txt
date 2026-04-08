@@ -1,0 +1,5 @@
+* TODO %? %a :References:
+:PROPERTIES:
+:CREATED: %U
+:END:
+%i

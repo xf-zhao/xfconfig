@@ -1,0 +1,8 @@
+* %a :Meetings:
+SCHEDULED: %(org-insert-time-stamp (org-read-date nil t "+5d")) DEADLINE: %(org-insert-time-stamp (org-read-date nil t "+3d"))
+:PROPERTIES:
+:LOCATION:
+:CREATED: %U
+:END:
+- #Participants ::
+- #Preparations ::

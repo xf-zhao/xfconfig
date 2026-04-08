@@ -1,0 +1,6 @@
+* READ [#C] %a
+DEADLINE: %(org-insert-time-stamp (org-read-date nil t "+7d"))
+:PROPERTIES:
+:CREATED: %U
+:END:
+- Expected: %?

@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+
+# If no argument, default to current directory
+TARGET=${1:-.}
+
+# If it's a file, get the parent directory
+if [[ -f "$TARGET" ]]; then
+    TARGET=$(dirname "$TARGET")
+fi
+
+# Get absolute path
+TARGET=$(realpath "$TARGET")
+
+if [[ ! -d "$TARGET" ]]; then
+    echo "Directory $TARGET does not exist."
+    exit 1
+fi
+
+# Session name logic: replace special characters with underscores
+# and ensure it doesn't start with a hyphen (which can break tmux commands)
+selected_name=$(basename "$TARGET" | tr ' .:' '___')
+
+# Ensure the name is not empty and doesn't lead with a hyphen
+if [[ $selected_name == -* ]]; then
+    selected_name="_$selected_name"
+fi
+
+tmux_running=$(pgrep tmux)
+
+# Case 1: Tmux is NOT running at all
+if [[ -z "$TMUX" ]] && [[ -z "$tmux_running" ]]; then
+    tmux new-session -s "$selected_name" -c "$TARGET"
+    exit 0
+fi
+
+# Case 2: Tmux server is running, but session might or might not exist
+if ! tmux has-session -t="$selected_name" 2> /dev/null; then
+    tmux new-session -ds "$selected_name" -c "$TARGET"
+fi
+
+# Switch or attach
+if [[ -z "$TMUX" ]]; then
+    tmux attach -t "$selected_name"
+else
+    tmux switch-client -t "$selected_name"
+fi

@@ -1,0 +1,10 @@
+* SOMEDAY %^{Title} - %^{Author} :Books:
+:PROPERTIES:
+:CREATED: %U
+:PAGES: %^{Pages}
+:GENRE: %^{Genre}
+:END:
+:LOGBOOK:
+:END:
+
+- #Recommendations :: %^{Recommended by}

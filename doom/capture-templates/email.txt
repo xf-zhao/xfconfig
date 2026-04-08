@@ -1,0 +1,6 @@
+* TODO %<%H:%M>  :Emails:
+DEADLINE: %(org-insert-time-stamp (org-read-date nil t "+3d"))
+:PROPERTIES:
+:CREATED: %U
+:END:
+- #Emails :: %a

@@ -1,0 +1,34 @@
+* [/] [[id:281994a9-9f1a-4e88-ad19-718e38273dd5][Daily Review]]
+** Close Out Today
+- [ ] Clock in.
+- [ ] Get clear
+  - [ ] Wechat inbox (File Transfer)
+  - [ ] Email Inboxes
+  - [ ] Twitter bookmarks
+  - [ ] GTD/INBOX
+  - [ ] Journal/INBOX
+  - [ ] Write down if anything related to money: [[http://192.168.3.4:8888/new-user][Firefly III on NAS]]
+  - [ ] Pay back immediately if possible.
+
+- [ ] Reschedule today's tasks (immersive -> process, deep -> shallow):
+- [ ] Recap knowledge + type English
+- [ ] Clear Downloads and Desktop Folders
+  #+BEGIN_SRC emacs-lisp
+  (dired "~/Downloads/")
+  (dired "~/Desktop/")
+  #+END_SRC
+- [ ] Clear Physical Desktop / Inbox / Notebook
+- [ ] Rethink today
+- [ ] Brush Teeth
+
+** Plan Tomorrow
+- [ ] In Todoist, look through Projects and Areas, focusing on the top 2-3 actions in each
+  - [ ] Ask yourself: What's the one thing I could do tomorrow such that by doing it, everything else will be easier or unnecessary?
+  - [ ] Decide which actions you'll do tomorrow
+  - [ ] Assign each a time-bound in tomorrow
+
+- [ ] Put Todoist and Calendar side by side.
+  - [ ] How much time do you realistically have tomorrow?
+  - [ ] How many uninterrupted blocks of an hour or more do you have for @immersive actions?
+
+- [ ] Clock out.

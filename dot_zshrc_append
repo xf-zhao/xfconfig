@@ -1,0 +1,19 @@
+# Set up fzf key bindings and fuzzy completion
+source <(fzf --zsh)
+bindkey '^T' transpose-chars
+bindkey '^X^F' fzf-file-widget
+
+# eval "$(zoxide init zsh)"
+# use `cd` instead of `z`
+eval "$(zoxide init --cmd cd zsh)"
+
+# vim
+alias vim=nvim
+
+# tmux
+alias ta="tmux attach"
+# tmux-sessionizer: `ts` for short
+export PATH="$HOME/.local/scripts:$PATH"
+
+eval "$(starship init zsh)"
+export PATH=$PATH:~/.config/emacs/bin

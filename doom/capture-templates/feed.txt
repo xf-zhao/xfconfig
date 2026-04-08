@@ -1,0 +1,10 @@
+* TODO To read: %a :Feeds:
+SCHEDULED: %(org-insert-time-stamp (org-read-date nil t "+10d"))
+:PROPERTIES:
+:EFFORT: %^{Effort}
+:CREATED: %U
+:END:
+%?
+
+- #Recommendations :: %^{Recommended by}
+- #Genre :: %^{Genre}

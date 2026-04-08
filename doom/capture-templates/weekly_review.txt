@@ -1,0 +1,41 @@
+*** [0/15] Get Clear
+- [ ] (If) wash clothes & set timer
+- [ ] Appoint next week's washing machine
+- [ ] Collect Loose Papers and Materials
+- [ ] Email Inboxes
+- [ ] Text Messages / Not responded Wechat
+- [ ] Voice Records
+- [ ] Physical Notebook
+- [ ] Kindle highlights
+- [ ] Browser Tabs
+- [ ] Feeds
+- [ ] Physical Objects
+- [ ] Papers
+- [ ] Downloads
+#+BEGIN_SRC emacs-lisp
+(dired "~/Downloads/")
+#+END_SRC
+- [ ] Desktop
+#+BEGIN_SRC emacs-lisp
+(dired "~/Desktop/")
+#+END_SRC
+- [ ] Clean room
+*** [0/6] Get Current
+- [ ] Re-arrange overdued tasks
+- [ ] Review not Scheduled todo Actions
+- [ ] Review Project (and Larger Outcome) Lists
+- [ ] Remove unused agenda entrances by =C-c [=
+- [ ] Review Stuck Projects
+- [ ] Archive completed or inactive projects
+- [ ] Update Budget
+#+BEGIN_SRC emacs-lisp
+  (progn
+    (browse-url "https://app.youneedabudget.com/")
+    (browse-url "https://www.schwab.com/"))
+#+END_SRC
+*** [0/4] Get Creative
+- [ ] Review [[id:5d1b5c4e-6905-481c-babe-7eefa0d263c5][Someday Maybe Do]] list
+- [ ] Be Creative and Courageous: Are there any new, wonderful, harebrained, creative, thought-provoking, risk-taking ideas you can capture and add into your system, or “external brain”?
+*** [0/0] Get Closed
+- [ ] Clear GTD Inbox
+- [ ] Clock out.
