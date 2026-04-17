@@ -40,7 +40,7 @@
 
 ;; If you use `org' and don't want your org files in the default location below,
 ;; change `org-directory'. It must be set before org loads!
-(setq org-directory "~/org/")
+(setq org-directory "~/workspace/org/")
 
 ;; `:` runs the same as `M-x` (e.g. `consult-M-x`).  Vim-style actions are
 ;; separate commands you invoke by name: `M-x w`, `M-x q`, `M-x wq`, …
